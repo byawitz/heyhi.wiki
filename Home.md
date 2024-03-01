@@ -20,4 +20,4 @@ Planned providers for now
 - [ ] Slack
 - [ ] SendInBlue
 - [ ] SendGrid
-- [ ] WebHook
+- [x] WebHook
